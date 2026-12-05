@@ -146,7 +146,7 @@ export default async function EsposizionePage({ params }: { params: Promise<{ id
                                                         src={urlFor(image).url()}
                                                         alt={e.titolo}
                                                         fill
-                                                        sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                                                        sizes="96px"
                                                         className="object-cover transition-transform duration-700 group-hover:scale-105"                                                        
                                                     />
                                                 </div>

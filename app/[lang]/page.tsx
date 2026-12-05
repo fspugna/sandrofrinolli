@@ -252,7 +252,7 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
                               alt={e.titolo || t.imageFallbackAlt}
                               fill
                               className="object-cover transition-transform duration-700 group-hover:scale-105"
-                              sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                              sizes="96px"
                             />
                           </div>
                         ) : null
@@ -296,7 +296,7 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
                               alt={n.titolo || t.imageFallbackAlt}
                               fill
                               className="object-cover transition-transform duration-700 group-hover:scale-105"
-                              sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                              sizes="96px"
                             />
                           </div>
                         ) : null
@@ -347,7 +347,7 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
                             alt={r.titolo || t.imageFallbackAlt}
                             fill
                             className="object-cover transition-transform duration-700 group-hover:scale-105"
-                            sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                            sizes="96px"
                           />
                         </div>
                       ) : null
